@@ -96,7 +96,7 @@ border-radius: 4px;
 
 .hero-image {
     width: 40%;
-    height: 350px;
+    height: 420px;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -192,11 +192,11 @@ margin-top: 2rem;
     }
 
     h1 {
-        font-size: 28px;
+        font-size: 35px;
     }
 
     p {
-        font-size: 16px;
+        font-size: 30px;
     }
 
 }

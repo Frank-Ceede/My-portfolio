@@ -61,3 +61,28 @@ li a:active{
 li:last-child a{
   border-radius: 0 0 2rem 2rem;
 }
+/* Responsive design for phones */
+@media screen and (max-width: 600px) {
+
+    body {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+}
+

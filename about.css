@@ -1,0 +1,14 @@
+@import 
+url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+p{
+     font-family: arial;
+}
+table,caption,th,td,tr{
+     border: 2px solid blue;
+     border-collapse: collapse;
+     font-family: 'arial', Courier, monospace;
+     padding: 0.5px;
+
+
+}

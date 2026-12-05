@@ -1,0 +1,70 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1{
+  border: 1.5px dashed #0f0;
+  width: 70%;
+  font-size: 3rem;
+  padding: 0.5em;
+  margin: 1em;
+}
+h2{
+  margin-left: 1rem;
+  text-decoration: underline;
+}
+body{
+  font-family: "Roboto", sans-serif;
+  width: 100%;
+}
+.P1{
+  width: 50ch;
+  margin-bottom: 2rem;
+  margin-left: 1em;
+  text-indent: 2em;
+}
+.me{
+  border: 5px double red;
+  width: 70%;
+  font-size: 1rem;
+  margin: 2em;
+  padding: 1em;
+  outline: 2px solid blue;
+  outline-offset: -9px;
+  
+}
+.logo{
+  background-color: #0f0;
+  margin: 3rem auto;
+  width: 150px;
+  height: 150px;
+  border: 2px solid purple;
+  border-radius: 75px;
+}
+.frame{
+  border: 2px double black;
+  width: 70%;
+  outline: 2px solid blue;
+  outline-offset: 5px;
+  margin-bottom: 2em;
+  margin-top: 2rem;
+  margin-left: 2em;
+}
+.service1{
+  margin-left: 3rem;
+  margin-bottom: 2em;
+}
+.service2{
+  margin-left: 3rem;
+  margin-bottom: 2em;
+}
+.bill{
+  margin-left: 3rem;
+  margin-bottom: 2em;
+}
+ 
